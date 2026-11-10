@@ -46,7 +46,7 @@ grinds the SQL database
 
 		<groupId>io.github.oewntk</groupId>
 		<artifactId>yaml2ser</artifactId>
-		<version>3.0.2</version>
+		<version>3.1.0</version>
 
 ## Dependencies
 
